@@ -8,6 +8,13 @@
 #        SITE_URL  = https://batistelaconsultoria.com
 #        BASE_PATH = /
 #   3. Faça um novo push (ou "Run workflow") para republicar.
+#
+# Por que este workflow roda sozinho (exceção decidida pela responsável em 06/12/2026):
+# a regra de infraestrutura de 02/11/2026 manda todo workflow ser só à mão, para não
+# gastar os 2.000 minutos mensais do GitHub Actions. Este repositório é PÚBLICO, e em
+# repositório público o Actions não desconta da cota. O site é estático, no GitHub
+# Pages, sem servidor nosso. Se o repositório virar privado, este gatilho de push sai
+# e fica só o `workflow_dispatch`.
 name: Deploy to GitHub Pages
 
 on:
